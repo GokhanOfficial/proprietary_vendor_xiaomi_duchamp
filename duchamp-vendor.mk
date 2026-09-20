@@ -444,16 +444,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/duchamp/proprietary/system/etc/public.libraries-mtk.txt:$(TARGET_COPY_OUT_SYSTEM)/etc/public.libraries-mtk.txt \
     vendor/xiaomi/duchamp/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
     vendor/xiaomi/duchamp/proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.hotwordenrollment.common.util.xml \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/AIHDR.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/AIHDR.dla \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/mimemc_2x_1088p_pre.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/mimemc_2x_1088p_pre.dla \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/mimemc_2x_1088p_pro.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/mimemc_2x_1088p_pro.dla \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/mimemc_2x_1088p_q0.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/mimemc_2x_1088p_q0.dla \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/mimemc_2x_1088p_q1.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/mimemc_2x_1088p_q1.dla \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/mimemc_2x_736p_pre.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/mimemc_2x_736p_pre.dla \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/mimemc_2x_736p_pro.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/mimemc_2x_736p_pro.dla \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/mimemc_2x_736p_q0.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/mimemc_2x_736p_q0.dla \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/mimemc_2x_736p_q1.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/mimemc_2x_736p_q1.dla \
-    vendor/xiaomi/duchamp/proprietary/vendor/data/model/object_detection.dla:$(TARGET_COPY_OUT_VENDOR)/data/model/object_detection.dla \
+    vendor/xiaomi/duchamp/proprietary/system_ext/etc/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_device.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/AudioParamOptions_mgvi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_mgvi.xml \
@@ -464,6 +455,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/CRSVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/CRSVolUI_ParamUnitDesc.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/CRSVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/CRSVol_AudioParam.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/CRSVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/CRSVol_ParamUnitDesc.xml \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/Codec_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Codec_AudioParam.xml \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/Codec_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Codec_ParamUnitDesc.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/FV-SAM-MTKXX.dat:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/FV-SAM-MTKXX.dat \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/HpImpedance_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/HpImpedance_AudioParam.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/HpImpedance_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/HpImpedance_ParamUnitDesc.xml \
@@ -486,6 +479,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/Playback_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_AudioParam.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/Playback_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_ParamTreeView.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/Playback_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_ParamUnitDesc.xml \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/Power_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Power_AudioParam.xml \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/Power_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Power_ParamUnitDesc.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/RecordDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordDMNR_AudioParam.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/RecordDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordDMNR_ParamUnitDesc.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/audio_param/RecordFIR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordFIR_AudioParam.xml \
@@ -594,7 +589,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/bokehParams.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/bokehParams.json \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/com.xiaomi.dcal.wu.golden:$(TARGET_COPY_OUT_VENDOR)/etc/camera/com.xiaomi.dcal.wu.golden \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/gma_custom.txt:$(TARGET_COPY_OUT_VENDOR)/etc/camera/gma_custom.txt \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/ldc/libalLDC.so:$(TARGET_COPY_OUT_VENDOR)/etc/camera/ldc/libalLDC.so \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/mimotion_c1b.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mimotion_c1b.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/mimotion_c1w.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mimotion_c1w.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/mimotion_f3b.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mimotion_f3b.bin \
@@ -603,6 +597,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/mimotion_f4w.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mimotion_f4w.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/mimotion_f5b.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mimotion_f5b.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/camera/mimotion_f5w.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mimotion_f5w.bin \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/displayconfig/display_id_4627039422300187648.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4627039422300187648.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_preference.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/elliptic_sensor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/elliptic_sensor.xml \
@@ -644,11 +639,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/android.hardware.security.keymint.mitee@3.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint.mitee@3.0-service.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/android.hardware.tetheroffload-V1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.tetheroffload-V1-service.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/init/em_hal_user.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/em_hal_user.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/fuelgauged_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_init.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/fuelgauged_nvram_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_nvram_init.rc \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/init/hw/init.batterysecret.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.batterysecret.rc \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/init/hw/init.mi_thermald.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mi_thermald.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/hw/init.mtkgki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mtkgki.rc \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/init/init.bt_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.bt_drv.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/init.cccimdinit.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccimdinit.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/init.cccirpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccirpcd.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/init.gps_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gps_drv.rc \
@@ -668,24 +663,19 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram-sevice.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/init/wlan_assistant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wlan_assistant.rc \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/init/volte_clientapi_ua.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/volte_clientapi_ua.rc \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/mali_platform.config:$(TARGET_COPY_OUT_VENDOR)/etc/mali_platform.config \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/misound_res_headphone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_headphone.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/misound_res_spk.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_spk.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/mpe.conf:$(TARGET_COPY_OUT_VENDOR)/etc/mpe.conf \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/nn/ot/neuron_detection.mdla3_5:$(TARGET_COPY_OUT_VENDOR)/etc/nn/ot/neuron_detection.mdla3_5 \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/nn/ot/neuron_detection.mdla5_0:$(TARGET_COPY_OUT_VENDOR)/etc/nn/ot/neuron_detection.mdla5_0 \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/nn/ot/neuron_detection.mdla5_1.cache:$(TARGET_COPY_OUT_VENDOR)/etc/nn/ot/neuron_detection.mdla5_1.cache \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/nn/ot/neuron_tracking.mdla3_5:$(TARGET_COPY_OUT_VENDOR)/etc/nn/ot/neuron_tracking.mdla3_5 \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/nn/ot/neuron_tracking.mdla5_0:$(TARGET_COPY_OUT_VENDOR)/etc/nn/ot/neuron_tracking.mdla5_0 \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/nn/ot/neuron_tracking.mdla5_1.cache:$(TARGET_COPY_OUT_VENDOR)/etc/nn/ot/neuron_tracking.mdla5_1.cache \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/mtk_platform_codecs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mtk_platform_codecs_config.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/nnapi_powerhal.json:$(TARGET_COPY_OUT_VENDOR)/etc/nnapi_powerhal.json \
-    vendor/xiaomi/duchamp/proprietary/vendor/etc/permissions/android.hardware.hardware_keystore.mitee.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.hardware_keystore.mitee.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/permissions/android.hardware.identity_credential.mitee.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.identity_credential.mitee.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/pq_flag.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pq_flag.xml \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy \
+    vendor/xiaomi/duchamp/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/slp_conf:$(TARGET_COPY_OUT_VENDOR)/etc/slp_conf \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/smartpa_param/AW_DSP.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/AW_DSP.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/etc/special_pws_channel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/special_pws_channel.xml \
@@ -706,7 +696,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/aw882xx_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw882xx_acf.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/connfem.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/connfem.cfg \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/conninfra.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/conninfra.cfg \
-    vendor/xiaomi/duchamp/proprietary/vendor/firmware/fm_cust.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/fm_cust.cfg \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/focaltech_ts_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/focaltech_ts_fw.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/goodix_cfg_group_duchamp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_cfg_group_duchamp.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/goodix_firmware_duchamp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_firmware_duchamp.bin \
@@ -714,19 +703,17 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/lib3a.ccu:$(TARGET_COPY_OUT_VENDOR)/firmware/lib3a.ccu \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/lib3a.ccu_dummy:$(TARGET_COPY_OUT_VENDOR)/firmware/lib3a.ccu_dummy \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/mali_csffw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mali_csffw.bin \
-    vendor/xiaomi/duchamp/proprietary/vendor/firmware/mt6635_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_coeff.bin \
-    vendor/xiaomi/duchamp/proprietary/vendor/firmware/mt6635_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_patch.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/remoteproc_scp:$(TARGET_COPY_OUT_VENDOR)/firmware/remoteproc_scp \
-    vendor/xiaomi/duchamp/proprietary/vendor/firmware/soc_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc_fm_v1_coeff.bin \
-    vendor/xiaomi/duchamp/proprietary/vendor/firmware/soc_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc_fm_v1_patch.bin \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/txpowerctrl.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/txpowerctrl.cfg \
     vendor/xiaomi/duchamp/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
     vendor/xiaomi/duchamp/proprietary/vendor/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/libnfc-nxp_RF.conf \
+    vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/123af5d1-d6f5-cc54-f78fa19030b2e76a.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/123af5d1-d6f5-cc54-f78fa19030b2e76a.ta \
     vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/14b0aad8-c011-4a3f-b66aca8d0e66f273.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/14b0aad8-c011-4a3f-b66aca8d0e66f273.ta \
     vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/2e8fade5-0c7a-46cc-810e6468baee66b9.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/2e8fade5-0c7a-46cc-810e6468baee66b9.ta \
     vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/377ee4e8-af0e-474f-a9d636a9268fe85c.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/377ee4e8-af0e-474f-a9d636a9268fe85c.ta \
     vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/3d08821c-33a6-11e6-a1fa089e01c83aa2.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/3d08821c-33a6-11e6-a1fa089e01c83aa2.ta \
     vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/4d573443-6a56-4272-ac6f2425af9ef9bb.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/4d573443-6a56-4272-ac6f2425af9ef9bb.ta \
+    vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/59a4867c-9fe5-f7c2-b409a46bae6ff73e.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/59a4867c-9fe5-f7c2-b409a46bae6ff73e.ta \
     vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/655a4b46-cd77-11ea-aafbf382a6988e7b.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/655a4b46-cd77-11ea-aafbf382a6988e7b.ta \
     vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/68bcd09d-4101-4c0a-9552ed0af9ae16b2.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/68bcd09d-4101-4c0a-9552ed0af9ae16b2.ta \
     vendor/xiaomi/duchamp/proprietary/vendor/mitee/ta/86f623f6-a299-4dfd-b560ffd3e5a62c29.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/86f623f6-a299-4dfd-b560ffd3e5a62c29.ta \
@@ -743,9 +730,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     APUWareApusysAidlServer \
     APUWareUtilsAidlServer \
-    android.hardware.bluetooth.audio-V3-ndk-v34 \
     android.hardware.bluetooth.audio-impl-mediatek \
-    android.hardware.security.keymint-V3-ndk-v34 \
     libGLES_meow \
     libMEOW_data \
     libMEOW_gift \
@@ -756,7 +741,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-impl-mediatek \
     android.hardware.sensors@2.X-subhal-mediatek \
     android.hardware.soundtrigger3-impl \
-    audio.bluetooth.default \
     audio.primary.mediatek \
     consumerir.common \
     gps.default \
@@ -787,7 +771,7 @@ PRODUCT_PACKAGES += \
     libHISCppAlgos \
     libJpgEncPipe \
     libMiMotion \
-    libMiVideoFilter \
+    libMiPhotoFilter \
     libMtkSpeechEnh \
     libNoFpsActor \
     libOpenCL \
@@ -801,7 +785,6 @@ PRODUCT_PACKAGES += \
     libaal_cust \
     libaal_key \
     libaal_sec \
-    libaedv \
     libaibld.nn6 \
     libaimemc \
     libaispq \
@@ -815,6 +798,7 @@ PRODUCT_PACKAGES += \
     libarcsoft_super_night_detection \
     libarmnn \
     libarmnn_ndk.mtk.vndk \
+    libaudio_aidl_conversion_common_ndk-v34 \
     libaudio_param_parser-vnd \
     libaudiocloudctrl \
     libaudiocompensationfilter_vendor \
@@ -827,7 +811,6 @@ PRODUCT_PACKAGES += \
     libaudiofmtconv \
     libaudioloudc \
     libaudioprimarydevicehalifclient \
-    libaudiosmartpamtk \
     libaudiotoolkit_vendor \
     libaurisysdemo \
     libawinicsmartpaparse \
@@ -836,8 +819,6 @@ PRODUCT_PACKAGES += \
     libbluetooth_audio_session_aidl_mtk \
     libbluetooth_mtk \
     libbluetooth_mtk_pure \
-    libbluetooth_relayer \
-    libbluetoothem_mtk \
     libbt-vendor \
     libbwc \
     libc++_shared \
@@ -922,8 +903,9 @@ PRODUCT_PACKAGES += \
     libjpeg-alpha_vendor \
     libjpegdecoder-v34 \
     libjpegencoder-v34 \
+    libkeymint_V3 \
+    libkeymint_remote_prov_support_V3 \
     libksensor \
-    libladder \
     libmbrainSDKv \
     libmiSAT \
     libmiSATTranslate \
@@ -941,6 +923,7 @@ PRODUCT_PACKAGES += \
     libmiphone_preview_bokeh \
     libmiphone_preview_bokeh_mono \
     libmiphone_preview_depth \
+    libmisight \
     libmisound \
     libmisoundcrossfade \
     libmisoundfpsop \
@@ -1035,10 +1018,11 @@ PRODUCT_PACKAGES += \
     libsn100u_fw \
     libspeech_enh_lib \
     libspeechparser_vendor \
-    libstagefright_bufferqueue_helper-v35 \
+    libstagefright_bufferqueue_helper-v36 \
     libstorage_otp \
     libsysenv \
     libteecli \
+    libtflite_mtk-vendor \
     libtrm \
     libultrahdr-v34 \
     libvia-ril \
@@ -1449,9 +1433,9 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.isphal-V1-ndk-vendor \
     vendor.mediatek.hardware.camera.postproc@1.0 \
     vendor.mediatek.hardware.camera.security@1.0 \
+    vendor.mediatek.hardware.clientapi-V1-ndk \
     vendor.mediatek.hardware.composer_ext-V1-ndk \
     vendor.mediatek.hardware.composer_ext@1.0 \
-    vendor.mediatek.hardware.engineermode-V1-ndk \
     vendor.mediatek.hardware.gnss-V1-ndk \
     vendor.mediatek.hardware.lbs-V1-ndk \
     vendor.mediatek.hardware.mbrain-V1-ndk \
@@ -1520,7 +1504,6 @@ PRODUCT_PACKAGES += \
     libcamera_mianode_jni.xiaomi \
     libcmdl_ndk.mtk \
     libcomutils \
-    libem_support_jni \
     libimsma \
     libimsma_adapt \
     libimsma_rtp \
@@ -1530,9 +1513,13 @@ PRODUCT_PACKAGES += \
     libmtkisp_metadata_sys \
     libmvpu_cic_ci_compiler.mtk \
     libmvpu_cic_ci_compiler_25.mtk \
+    libmvpu_cic_ci_compiler_30.mtk \
     libmvpu_clc_14_mvpu_debuginfo_25.mtk \
     libmvpu_clc_14_mvpu_elf_25.mtk \
     libmvpu_clc_14_mvpu_utility_25.mtk \
+    libmvpu_clc_30_mvpu_debuginfo.mtk \
+    libmvpu_clc_30_mvpu_elf.mtk \
+    libmvpu_clc_30_mvpu_utility.mtk \
     libmvpu_clc_mvpu_debuginfo.mtk \
     libmvpu_clc_mvpu_elf.mtk \
     libmvpu_clc_mvpu_utility.mtk \
@@ -1540,22 +1527,29 @@ PRODUCT_PACKAGES += \
     libmvpu_engine.mtk \
     libmvpu_engine_25.mtk \
     libmvpu_engine_25_pub.mtk \
+    libmvpu_engine_30.mtk \
     libmvpu_engine_pub.mtk \
     libmvpu_pattern.mtk \
     libmvpu_pattern_25.mtk \
     libmvpu_pattern_25_pub.mtk \
+    libmvpu_pattern_30.mtk \
     libmvpu_pattern_pub.mtk \
     libmvpu_runtime.mtk \
     libmvpu_runtime_25.mtk \
     libmvpu_runtime_25_pub.mtk \
+    libmvpu_runtime_30.mtk \
     libmvpu_runtime_builtin.mtk \
     libmvpu_runtime_builtin_25.mtk \
     libmvpu_runtime_pub.mtk \
     libmvpuop25_mtk_cv.mtk \
     libmvpuop25_mtk_nn.mtk \
+    libmvpuop30_mtk_nn.mtk \
     libmvpuop_mtk_cv.mtk \
     libmvpuop_mtk_nn.mtk \
     libneuron_graph_delegate.mtk \
+    libneuron_sys_util.mtk \
+    libneuronservice_adapter.mtk \
+    libneuronusdk_adapter.9.mtk \
     libneuronusdk_adapter.mtk \
     libnir_neon_driver_ndk.mtk \
     libsignal \
@@ -1579,6 +1573,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.apuware.xrp@2.0 \
     vendor.mediatek.hardware.camera.isphal-V1-ndk \
     vendor.mediatek.hardware.camera.isphal@1.0 \
+    vendor.mediatek.hardware.neuropilot.neuronservice-V1-ndk \
     vendor.mediatek.hardware.videotelephony-V1-ndk \
     vendor.mediatek.hardware.videotelephony@1.0 \
     com.xiaomi.plugin.arcsoftsr \
@@ -1651,19 +1646,16 @@ PRODUCT_PACKAGES += \
     libtruetone \
     libvideomode \
     com.google.android.widevine.nonupdatable \
-    HotwordEnrollmentOKGoogleRISCV \
-    HotwordEnrollmentXGoogleRISCV \
-    EngineerMode \
+    HotwordEnrollmentXGoogleRISCV_WIDEBAND \
+    HotwordEnrollmentYGoogleRISCV_WIDEBAND \
     ImsService \
     MiuiCamera \
     MtkGbaService \
+    MtkTelephonyAssist \
     com.android.hotwordenrollment.common.util \
     mediatek-ims-base \
-    mediatek-ims-common \
     mediatek-ims-extension-plugin \
-    mediatek-telecom-common \
     mediatek-telephony-base \
-    mediatek-telephony-common \
     android.hardware.gatekeeper-service.mitee.xml \
     android.hardware.identity@5.0-service.mitee.xml \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
@@ -1671,8 +1663,7 @@ PRODUCT_PACKAGES += \
     android.hardware.security.secureclock-service.mitee.xml \
     android.hardware.security.sharedsecret-service.mitee.xml \
     android.hardware.tetheroffload-V1-service.xml \
-    bluetooth_audio.xml \
-    em_hal_service.xml \
+    bluetooth_audio_V3.xml \
     gnss-mtk-default.xml \
     gnss-mtk.xml \
     manifest_allocator.xml \
@@ -1696,7 +1687,6 @@ PRODUCT_PACKAGES += \
     ccci_rpcd \
     conninfra_loader \
     displayfeature \
-    em_hidl \
     fuelgauged \
     fuelgauged_nvram \
     android.hardware.gatekeeper-service.mitee \
@@ -1726,7 +1716,7 @@ PRODUCT_PACKAGES += \
     mtk_lbs_service \
     nvram_daemon \
     tee-supplicant \
-    wlan_assistant \
+    volte_clientapi_ua \
     vtservice \
     fidoca_mitee \
     vendor.xiaomi.sensor.citsensorservice.aidl \
@@ -2150,3 +2140,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libpqparamparser_so \
     vendor_lib64_mtk000_mipi_raw_IdxMgr_so \
     vendor_lib64_mtk000_mipi_raw_tuning_so
+
+PRODUCT_BOOT_JARS += \
+    system_ext:mediatek-ims-base \
+    system_ext:mediatek-telephony-base
