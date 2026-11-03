@@ -23,7 +23,7 @@ $(call add-radio-file-sha1-checked,radio/modem.img,a7120fb5eb6a1ac3d819d3eed4d14
 $(call add-radio-file-sha1-checked,radio/mvpu_algo.img,ce160658dd3d403cb990e20e9f87583a442a4f38)
 $(call add-radio-file-sha1-checked,radio/pi_img.img,d17303471295f4774d5c317aeb5e2f5bc9028e08)
 $(call add-radio-file-sha1-checked,radio/preloader_raw.img,41b6a9865729b1beac69867c79562920cee931d1)
-$(call add-radio-file-sha1-checked,radio/scp.img,e23aa619a8788b042f65de87db46be90ad5acbc3)
+$(call add-radio-file-sha1-checked,radio/scp.img,c601472401c4b207cae50a2a9ab3a45b46cfdc19)
 $(call add-radio-file-sha1-checked,radio/spmfw.img,df6d44690149717c63603221cb3964cffb695ebd)
 $(call add-radio-file-sha1-checked,radio/sspm.img,8c3228d3f51b0363edebb60e3abd3ab3f2327211)
 $(call add-radio-file-sha1-checked,radio/tee.img,245611f0f2c445f9aec05ea1167d3b34c88c3c78)
