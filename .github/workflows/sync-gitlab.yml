@@ -1,6 +1,9 @@
 name: Sync from GitLab upstream
 
 on:
+  push:
+    branches:
+      - mirror-sync
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
