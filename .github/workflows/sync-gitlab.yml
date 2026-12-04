@@ -1,0 +1,26 @@
+name: Sync from GitLab upstream
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mirror lineage-23.2 (with Git LFS) from GitLab
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git lfs install --skip-repo
+          git clone --branch lineage-23.2 --single-branch https://gitlab.com/Adarsh0127-Elite/proprietary_vendor_xiaomi_duchamp.git mirror
+          cd mirror
+          git lfs fetch --all origin lineage-23.2
+          git remote add github "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git lfs push github lineage-23.2
+          git push github refs/heads/lineage-23.2:refs/heads/lineage-23.2 --force
